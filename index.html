@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171724">
+  <title>ShelfWise · Mercado Norte</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 36 36" width="33" height="33" aria-hidden="true">
+        <path fill="#c4fa67" d="m2 10 22-9 10 5-22 9zm0 8 10 5 22-9V9l-22 9-10-5zm0 8 10 5 22-9v-5l-22 9-10-5z"/>
+      </svg>ShelfWise
+    </div>
+    <nav aria-label="Espacios de trabajo">
+      <button data-tab="plan"><i data-icon="plan"></i>Distribución</button>
+      <button data-tab="shelf"><i data-icon="shelf"></i>Planogramas</button>
+      <button data-tab="stats"><i data-icon="chart"></i>Análisis</button>
+      <button data-tab="guide"><i data-icon="book"></i>Guía</button>
+    </nav>
+    <button class="avatar" data-action="about" aria-label="Acerca de la demo">MN</button>
+  </header>
+  <main>
+    <section class="intro">
+      <div><div class="eyebrow">PROYECTO DEMOSTRATIVO <b>·</b> MONTERREY, MX</div><h1>Mercado Norte <span>70 m²</span></h1></div>
+      <div class="actions">
+        <div class="switch">
+          <button data-version="original">Actual</button>
+          <button data-version="proposal">Propuesta</button>
+        </div>
+        <button class="primary" data-action="export"><i data-icon="download"></i>Exportar</button>
+      </div>
+    </section>
+    <div id="workspace"></div>
+    <footer><span id="save"></span><span>Datos simulados · Precios en MXN</span></footer>
+  </main>
+  <dialog aria-labelledby="title"></dialog>
+  <div id="notice" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
